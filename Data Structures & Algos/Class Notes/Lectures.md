@@ -35,5 +35,13 @@
 | [[Data Structures & Algos/Class Notes/Lecture 15\|Lecture 15]] | Array Representation & Tree Traversals | Index formulas, preorder/inorder/postorder, level-order (BFS) |
 | [[Data Structures & Algos/Class Notes/Lecture 16\|Lecture 16]] | Heap Trees & Priority Queues | Upward/downward reheapification, building a heap, heapsort |
 | [[Data Structures & Algos/Class Notes/Lecture 17\|Lecture 17]] | Tree Traversals & Expression Trees | Pre/in/postorder, expression trees, building a tree from infix with two stacks |
+| [[Data Structures & Algos/Class Notes/Lecture 18\|Lecture 18]] | AVL Trees | Balance factor (LH − RH), x/y/z pointers, LL/RR/LR/RL rotations |
+| [[Data Structures & Algos/Class Notes/Lecture 19\|Lecture 19]] | Deleting a Node from a BST | 3 cases, inorder predecessor (largest in left subtree), deleting the root |
+
+## Hashing
+
+| Lecture | Topic | Key ideas |
+| --- | --- | --- |
+| [[Data Structures & Algos/Class Notes/Lecture 20\|Lecture 20]] | Hash Tables | Hash functions, collisions, linear/quadratic probing, double hashing, O(1) average |
 
 *No notes yet for Lectures 4 and 9.*
