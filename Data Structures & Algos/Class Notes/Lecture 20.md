@@ -301,3 +301,8 @@ Try it before opening the answer. Draw slots 0 to 19 and insert one key at a tim
 
 > [!example]- Answer
 > The probes from slot 7 are 7, 8, 11, 16, 3, 12, **3, 16, 11, 8, 7**. After j = 5 they only repeat, so from slot 7 quadratic probing can reach just **6 of the 20 slots**. 20 isn't prime. With a prime size like 19 or 23, the first half of the probes all hit different slots.
+
+# Lecture Notes
+![[F71898D7-B5D0-45CE-98E3-B026984E2291_1_102_o.jpeg]]
+![[F0E84026-FC36-4B47-9584-DA6B2B6DBA84_1_102_o.jpeg]]
+![[68F31FD8-C345-4357-AE8C-D5486BEE772E_1_102_o.jpeg]]
