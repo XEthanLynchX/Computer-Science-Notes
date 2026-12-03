@@ -44,4 +44,11 @@
 | --- | --- | --- |
 | [[Data Structures & Algos/Class Notes/Lecture 20\|Lecture 20]] | Hash Tables | Hash functions, collisions, linear/quadratic probing, double hashing, O(1) average |
 
+## Graphs
+
+| Lecture | Topic | Key ideas |
+| --- | --- | --- |
+| [[Data Structures & Algos/Class Notes/Lecture 21\|Lecture 21]] | Graphs | Directed/undirected, weighted, in/out-degree, reflexive/symmetric/transitive, adjacency matrix, DFS & BFS |
+| [[Data Structures & Algos/Class Notes/Lecture 22\|Lecture 22]] | Adjacency Matrix Multiplication & Warshall's Algorithm | Aᵏ counts paths of length k, the 10-question final exam problem, reachability matrix R |
+
 *No notes yet for Lectures 4 and 9.*

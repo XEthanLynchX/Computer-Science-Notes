@@ -97,7 +97,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data Structures & Algos/Class Notes/Lecture 10.md",
+                "file": "Data Structures & Algos/Class Notes/Lecture 21.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -112,11 +112,35 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Lecture 10"
+              "title": "Lecture 21"
+            }
+          },
+          {
+            "id": "094ea834156f3e7b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data Structures & Algos/Class Notes/Lecture 22.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Lecture 22"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -290,17 +314,19 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "11d1b137428d40c8",
+  "active": "094ea834156f3e7b",
   "lastOpenFiles": [
+    "Data Structures & Algos/Class Notes/Lecture 21.md",
+    "Data Structures & Algos/Class Notes/Lecture 20.md",
+    "Data Structures & Algos/Class Notes/Lecture 22.md",
+    "Data Structures & Algos/Class Notes/Lecture 10.md",
     "Data Structures & Algos/Class Notes/Lecture 8.md",
     "Data Structures & Algos/Class Notes/Lecture 11 (2).md",
     "Data Structures & Algos/Class Notes/Lecture 14.md",
-    "Data Structures & Algos/Class Notes/Lecture 21.md",
     "Data Structures & Algos/Class Notes/Lecture 19.md",
     "Data Structures & Algos/Class Notes/imgs/68F31FD8-C345-4357-AE8C-D5486BEE772E_1_102_o.jpeg",
     "Data Structures & Algos/Class Notes/imgs/D30706ED-70F3-4B50-8EF0-86D2392A4696_1_105_c.jpeg",
     "Data Structures & Algos/Class Notes/imgs/F96832F3-C671-42B3-9781-D9581DFD89D8_1_105_c.jpeg",
-    "Data Structures & Algos/Class Notes/Lecture 20.md",
     "Data Structures & Algos/Class Notes/imgs/F0E84026-FC36-4B47-9584-DA6B2B6DBA84_1_102_o.jpeg",
     "Data Structures & Algos/Class Notes/imgs/F71898D7-B5D0-45CE-98E3-B026984E2291_1_102_o.jpeg",
     "Data Structures & Algos/Class Notes/Lectures.md",
@@ -322,7 +348,6 @@
     "Data Structures & Algos/Class Notes/Lecture 3.md",
     "Data Structures & Algos/Class Notes/Lecture 2.md",
     "Data Structures & Algos/Class Notes/Lecture 1.md",
-    "Data Structures & Algos/Class Notes/Lecture 10.md",
     "Data Structures & Algos/Class Notes/Lecture 12.md",
     "Pro and Cons of each Data Structure.md",
     "LEc.md",
